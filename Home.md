@@ -276,6 +276,11 @@ With the modular design pattern, separate concerns within an applications are de
         }`
 ###Conclusion###
 Even though there are many excellent tried and tested ioc containers available, there is a case for constructing  your own both in terms of controlling its footprint size and tailoring the functionality to your requirements. Also, it may turn out to be a good exercise in the use of Generic methods, delegates  and the building of expression trees.
+##References##
+The idea of calling a delegate from a Dictionary is not new. It has been  used for some time to replace long Switch statements. There’s a reference [here](https://social.msdn.microsoft.com/Forums/en-US/0e4a2fc8-1db3-4093-8b83-83c598044917/syntax-help-calling-a-delegate-from-a-dictionary?forum=csharplanguage) from 2006. 
+In 2007 a [blog](https://ayende.com/blog/2886/building-an-ioc-container-in-15-lines-of-code) by Ayende Rahien showed how to build a container in just 15 lines of code using a similar technique. 
+In 2013 Rui Jarimba wrote an excellent [article](https://ruijarimba.wordpress.com/2013/10/28/implementing-a-basic-ioc-container-using-csharp/) about implementing  an Ioc container that used `Dictionary<Type,Delegate>`.   
+One of the best and most detailed explanations of how to construct a container is the Code Project article [Expandable IoC Container](http://www.codeproject.com/Articles/692888/Expandable-IoC-Container) by Paulo Zemek, posted in 2015. I have adopted and  adapted many of  his ideas, especially the use of expression trees to call multiple constructors. So any credit for originality in that regard should go to Paulo. 
 
 
 
